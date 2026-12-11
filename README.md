@@ -1,2 +1,2 @@
 # ojailbreaks-archive
-a jbs archives for ojailbreaks
+a jbs archive for ojailbreaks
